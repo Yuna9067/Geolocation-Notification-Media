@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initil-scale=1">
+    <title>Timeline</title>
+</head>
+<body>
+    <main class="app">
+        <section id="timeline" class="timeline"></section>
+        <div id="preview" class="preview" hidden>
+            <video id="preview-video" muted autoplay playsinline></video>
+        </div>
+        <footer class="composer">
+            <input id="text" type="text" placeholder="Введите текст и нажмите Enter" autocomlete="off">
+            <div id="idle" class="tools">
+                <button id="btn-audio" type="button" title="Записать аудио">🎤</button>
+                <button id="btn-video" type="button" title="Запимать видео">🎥</button>
+            </div>
+            <div id="recording" class="tools" hidden>
+                <button id="btn-ok" type="button" title="Готово">✔</button>
+                <span id="timer">00:00</span>
+                <button id="btn-cancel" type="button" title="Отмена">✖</button>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>
