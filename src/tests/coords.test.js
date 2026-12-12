@@ -1,4 +1,4 @@
-import { parseCoords } from './coords';
+import { parseCoords } from '../js/coords';
 
 const expected = { latitude: 51.50851, longitude: -0.12572 };
 
